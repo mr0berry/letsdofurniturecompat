@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.example.createfurnitureseats.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ContraptionMixin",
+    "ContraptionDeskChairGuardMixin",
+    "DeskChairBlockMixin",
+    "ChairEntityMixin",
+    "GeneralUtilAccessor",
+    "GeneralUtilUseItemOnMixin",
+    "GeneralUtilBlockLdfChairMixin",
+    "SeatEntityBridgeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

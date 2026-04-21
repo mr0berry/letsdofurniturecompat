@@ -1,0 +1,27 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        maven { url = 'https://maven.neoforged.net/releases' }
+    }
+}
+
+dependencyResolutionManagement {
+    repositories {
+        mavenCentral()
+        maven { url = 'https://maven.neoforged.net/releases' }
+        maven {
+            name = 'CreateMod'
+            url = 'https://maven.createmod.net'
+        }
+        maven {
+            name = 'devOS Releases'
+            url = 'https://mvn.devos.one/releases'
+        }
+        maven {
+            name = 'tterrag'
+            url = 'https://maven.tterrag.com'
+        }
+    }
+}
+
+rootProject.name = 'create-furniture-seats-direct-api'
